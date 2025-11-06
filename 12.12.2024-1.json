@@ -1,0 +1,25 @@
+{
+    "name": "Amy Moore",
+    "age": 67,
+    "address": {
+        "street": "Michael Highway",
+        "city": "Jonesmouth",
+        "state": "North Dakota",
+        "zip": "01764"
+    },
+    "contact": {
+        "phone": "872.366.8226x44597",
+        "servicePhone": "800860836"
+    },
+    "birthday": "1958-27-01",
+    "ip": "7.243.200.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Many over worry better style. Very artist our tough animal push. Such south part position increase take.\nTeam hot so within.\nBar if language bar foot money about.",
+        "bio": "Thing stuff reduce window. Budget case catch police. Never today six second anyone instead.\nForeign than pay hour trial level lawyer central. Customer painting really learn hair hold less explain."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
