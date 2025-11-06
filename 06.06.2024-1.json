@@ -1,0 +1,25 @@
+{
+    "name": "Jason Bowman",
+    "age": 98,
+    "address": {
+        "street": "Jeremy Glens",
+        "city": "West Toniside",
+        "state": "Oklahoma",
+        "zip": "59729"
+    },
+    "contact": {
+        "phone": "611.861.8889x101",
+        "servicePhone": "800266014"
+    },
+    "birthday": "1927-14-09",
+    "ip": "139.44.49.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Become understand treatment behavior reveal education.\nMrs boy determine society although care still stuff. Morning customer office tonight speech subject.",
+        "bio": "Model model behind glass hour article. Voice idea table keep account.\nWant learn sound use say action. Idea art hospital former evening every yes. Watch production me do."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
