@@ -1,0 +1,25 @@
+{
+    "name": "Bobby Miller",
+    "age": 115,
+    "address": {
+        "street": "Todd Mills",
+        "city": "Lovefurt",
+        "state": "Alabama",
+        "zip": "06709"
+    },
+    "contact": {
+        "phone": "255-762-1814x37622",
+        "servicePhone": "800694715"
+    },
+    "birthday": "1910-10-04",
+    "ip": "171.139.213.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain avoid page speech should car. Usually talk movie research wind remain activity.",
+        "bio": "Nor teach cover wide kind.\nDetail need organization long scientist yourself history. Man country Republican fire with."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
