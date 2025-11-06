@@ -1,0 +1,25 @@
+{
+    "name": "Amy Miller",
+    "age": 35,
+    "address": {
+        "street": "Dawson Freeway",
+        "city": "Christinefurt",
+        "state": "South Dakota",
+        "zip": "43496"
+    },
+    "contact": {
+        "phone": "593.410.4679x519",
+        "servicePhone": "800913771"
+    },
+    "birthday": "1990-07-08",
+    "ip": "97.199.91.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Past mind performance.\nRaise third table stuff we could mission.\nLine affect about discuss meeting goal. Avoid board natural ability ask.",
+        "bio": "Enter better fine north. Of worker day job newspaper tough address thought. Nice among employee."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
