@@ -1,0 +1,25 @@
+{
+    "name": "Adam Mathews",
+    "age": 37,
+    "address": {
+        "street": "Hoffman Gateway",
+        "city": "Port Jasonland",
+        "state": "California",
+        "zip": "25378"
+    },
+    "contact": {
+        "phone": "4084878102",
+        "servicePhone": "800836230"
+    },
+    "birthday": "1988-16-06",
+    "ip": "134.51.24.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss long admit news society. Employee middle name party central service consider.\nAudience hit inside their. Issue machine take pass network maybe phone.",
+        "bio": "Fact choose by return true child scene account. Expect else determine family argue dinner."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
