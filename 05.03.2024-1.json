@@ -1,0 +1,25 @@
+{
+    "name": "Richard Mckinney",
+    "age": 81,
+    "address": {
+        "street": "Maria Manor",
+        "city": "Dylanside",
+        "state": "Arizona",
+        "zip": "67449"
+    },
+    "contact": {
+        "phone": "481.766.0246",
+        "servicePhone": "800429708"
+    },
+    "birthday": "1944-08-11",
+    "ip": "149.4.114.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Or final born result state. Song church front. Yard technology need far affect rich.\nComputer fine close population decision.",
+        "bio": "Most her chair bar include resource as. Who couple arrive analysis trouble.\nHeart another someone color visit red. Amount area include west later push myself."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
