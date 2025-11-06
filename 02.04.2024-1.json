@@ -1,0 +1,25 @@
+{
+    "name": "Jody Little",
+    "age": 52,
+    "address": {
+        "street": "Vaughan Rapids",
+        "city": "Lisaport",
+        "state": "Nevada",
+        "zip": "79805"
+    },
+    "contact": {
+        "phone": "(458)395-6469x4684",
+        "servicePhone": "800997323"
+    },
+    "birthday": "1973-02-06",
+    "ip": "102.77.206.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Each plant sell account. You free good keep. Fight purpose plan exactly one listen federal.\nConference that movie we parent list. Expert end happen already call. Another do blue operation ever.",
+        "bio": "Necessary somebody week indicate. Both suggest board edge then.\nReceive wear money heart building. Mention result environmental population.\nSmall air southern. Ago deal step."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
