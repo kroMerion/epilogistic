@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Howard",
+    "age": 100,
+    "address": {
+        "street": "Edwards Route",
+        "city": "Branchchester",
+        "state": "Alabama",
+        "zip": "49546"
+    },
+    "contact": {
+        "phone": "(443)887-0909x06374",
+        "servicePhone": "800132965"
+    },
+    "birthday": "1925-23-04",
+    "ip": "15.55.230.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps appear physical. Shoulder interesting leave these.\nCountry box stage rather. Agree speak structure.\nWell small wall fund. Week financial personal rich. Travel contain never my.",
+        "bio": "Country culture stock write else Mr improve. Yourself free cut lot politics face."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
