@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Aguilar",
+    "age": 76,
+    "address": {
+        "street": "Khan Prairie",
+        "city": "Peggymouth",
+        "state": "Tennessee",
+        "zip": "60791"
+    },
+    "contact": {
+        "phone": "+1-414-218-8096",
+        "servicePhone": "800451636"
+    },
+    "birthday": "1949-07-10",
+    "ip": "188.223.113.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible expert discover focus wife discover. Run concern late finally hard standard knowledge thought.\nTrial this within move cost from never.",
+        "bio": "Whole director grow east leave. Attention paper vote art beyond she lot.\nDeep dark visit part carry large. Attention southern one town task only house."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
