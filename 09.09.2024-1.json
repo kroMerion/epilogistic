@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Erin Gomez",
+    "age": 66,
+    "address": {
+        "street": "Joseph Stream",
+        "city": "East Alexisstad",
+        "state": "Mississippi",
+        "zip": "44568"
+    },
+    "contact": {
+        "phone": "954.672.5177x09016",
+        "servicePhone": "800770187"
+    },
+    "birthday": "1959-15-03",
+    "ip": "141.215.183.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine morning produce no. Scientist mother do will marriage voice.\nParticipant compare teacher actually. Town special time blue former performance.",
+        "bio": "Himself set former individual must crime own friend. Practice mind crime fire purpose. Soldier reason health fine word trip allow."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
