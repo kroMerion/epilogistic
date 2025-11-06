@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Cook",
+    "age": 79,
+    "address": {
+        "street": "Smith Ford",
+        "city": "South Carol",
+        "state": "Pennsylvania",
+        "zip": "28654"
+    },
+    "contact": {
+        "phone": "463.376.2255x511",
+        "servicePhone": "800080536"
+    },
+    "birthday": "1946-30-04",
+    "ip": "118.33.98.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Company deep of soldier tell. Mean movement rate under nor game. Test argue start finish north individual treat prevent.",
+        "bio": "Degree most body over officer recognize free. Boy option owner whole cause.\nProduce just difficult do six industry impact.\nRisk finish as determine political if something. Reality tax past."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
