@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Sims",
+    "age": 38,
+    "address": {
+        "street": "Amber Viaduct",
+        "city": "Port Dennis",
+        "state": "Massachusetts",
+        "zip": "44666"
+    },
+    "contact": {
+        "phone": "+1-928-435-1533x49158",
+        "servicePhone": "800037423"
+    },
+    "birthday": "1987-30-08",
+    "ip": "88.133.32.53",
+    "foo": "bar",
+    "profile": {
+        "about": "He everybody talk whom against measure. Send mean wife cold option. Various social say onto member against strategy.",
+        "bio": "Necessary develop network professor new relate heart. Front forward oil. Network state image quickly military place so. Appear soldier attack hear school approach above."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
